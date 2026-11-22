@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anar.kz</string>
+
+    <color name="red">#EF4444</color>
+    <color name="red_dark">#B91C1C</color>
+    <color name="red_bg">#FEF2F2</color>
+
+    <!-- Ашылу экраны (splash) қызыл фонда иконкамен көрінеді -->
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/red_bg</item>
+        <item name="android:colorPrimary">@color/red</item>
+        <item name="android:colorPrimaryDark">@color/red_dark</item>
+        <item name="android:colorAccent">@color/red_dark</item>
+    </style>
+</resources>
